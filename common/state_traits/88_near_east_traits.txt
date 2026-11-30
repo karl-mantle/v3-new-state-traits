@@ -1,0 +1,117 @@
+﻿state_trait_mocha = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_coffee.dds"
+	
+	modifier = {
+		building_coffee_plantation_throughput_add = 0.2
+	}
+}
+
+state_trait_caspian_sea = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+	}
+}
+
+state_trait_bab_el_mandeb = {
+	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	
+	modifier = {
+		state_building_port_max_level_add = 2
+		state_building_naval_base_max_level_add = 10	
+	}
+}
+
+state_trait_bosporus_strait = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 15
+	}
+}
+
+state_trait_dardanelles = {
+	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	
+	modifier = {
+		building_shipyards_throughput_add = 0.1
+		building_military_shipyards_throughput_add = 0.1
+		state_building_port_max_level_add = 2
+		state_building_naval_base_max_level_add = 10	
+	}
+}
+
+state_trait_hormuz_strait = {
+	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	
+	modifier = {
+		state_building_port_max_level_add = 2
+		state_building_naval_base_max_level_add = 10	
+	}
+}
+
+state_trait_karun_river = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+	}
+}
+
+state_trait_oxus_river = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+	}
+}
+
+state_trait_ishim_river = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 5
+	}
+}
+
+state_trait_anatolian_plateau = {
+	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	
+	modifier = {
+		building_group_bg_agriculture_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1
+	}
+}
+
+state_trait_alborz_coalfield = {
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	
+	modifier = {
+		building_coal_mine_throughput_add = 0.1
+	}
+}
+
+state_trait_zonguldak_basin = {
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	
+	modifier = {
+		building_coal_mine_throughput_add = 0.1
+	}
+}
+
+state_trait_latakia_tobacco = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	
+	modifier = {
+		goods_output_tobacco_mult = 0.1
+	}
+}
+
+state_trait_turkish_tobacco = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	
+	modifier = {
+		goods_output_tobacco_mult = 0.1
+	}
+}

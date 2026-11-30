@@ -1,0 +1,111 @@
+﻿state_trait_tian_shan = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.2
+	}
+}
+
+state_trait_ta_shan = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
+state_trait_japanese_alps = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
+state_trait_baikal_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.2
+	}
+}
+
+state_trait_sredinny_range = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
+state_trait_songliao_plain = {
+	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	
+	modifier = {
+		building_group_bg_wheat_farms_throughput_add = 0.1
+	}
+}
+
+state_trait_central_plains = {
+	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	
+	modifier = {
+		building_group_bg_rice_farms_throughput_add = 0.1
+		building_group_bg_wheat_farms_throughput_add = 0.1
+	}
+}
+
+state_trait_yangtze_delta = {
+	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	
+	modifier = {
+		building_group_bg_agriculture_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1
+	}
+}
+
+state_trait_osaka_bay = {
+	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	
+	modifier = {
+		state_building_port_max_level_add = 2
+		state_building_naval_base_max_level_add = 10
+	}
+}
+
+state_trait_fushun_coalfield = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	
+	modifier = {
+		building_coal_mine_throughput_add = 0.1
+	}
+}
+
+state_trait_shanxi_coalfields = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	
+	modifier = {
+		building_coal_mine_throughput_add = 0.1
+	}
+}
+
+state_trait_paktong = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lead.dds"
+
+	modifier = {
+		building_lead_mine_throughput_add = 0.2
+	}
+}
+
+state_trait_satsuma_ware = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_porcelain.dds"
+	
+	modifier = {
+		goods_output_porcelain_mult = 0.1
+	}
+}

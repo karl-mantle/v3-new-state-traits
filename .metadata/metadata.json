@@ -1,0 +1,12 @@
+{
+  "name": "New State Traits",
+  "id": "",
+  "version": "1.0.0",
+  "supported_game_version": "1.12.*",
+  "short_description": "Adds new state traits to the game for more strategic depth.",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

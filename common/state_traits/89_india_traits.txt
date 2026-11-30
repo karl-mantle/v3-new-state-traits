@@ -1,0 +1,41 @@
+﻿state_trait_pamir_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
+state_trait_hindu_kush = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+}
+
+state_trait_assam_tea = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
+	
+	modifier = {
+		goods_output_tea_mult = 0.1
+	}
+}
+
+state_trait_darjeeling_tea = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
+	
+	modifier = {
+		goods_output_tea_mult = 0.1
+	}
+}
+
+state_trait_ceylon_tea = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
+	
+	modifier = {
+		goods_output_tea_mult = 0.1
+	}
+}

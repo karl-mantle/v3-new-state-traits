@@ -1,0 +1,272 @@
+﻿# This is executed last among all history
+GLOBAL = {
+
+	# 81_scandavia_traits.txt
+	s:STATE_NORTHERN_NORWAY = {
+		add_state_trait = state_trait_scandes
+	}
+	s:STATE_EASTERN_NORWAY = {
+		add_state_trait = state_trait_scandes
+	}
+	s:STATE_WESTERN_NORWAY = {
+		add_state_trait = state_trait_scandes
+	}
+	s:STATE_NORRLAND = {
+		add_state_trait = state_trait_scandes
+	}
+
+	# 82_british_isles_traits.txt
+	s:STATE_HOME_COUNTIES = {
+		add_state_trait = state_trait_river_thames
+	}
+	s:STATE_YORKSHIRE = {
+		add_state_trait = state_trait_great_northern_coalfield
+		add_state_trait = state_trait_tyneside
+	}
+	s:STATE_WALES = {
+		add_state_trait = state_trait_snowdonia
+	}
+	s:STATE_ULSTER = {
+		add_state_trait = state_trait_killybegs
+	}
+	s:STATE_HIGHLANDS = {
+		add_state_trait = state_trait_scapa_flow
+	}
+	s:STATE_MUNSTER = {
+		add_state_trait = state_trait_cork_harbour
+	}
+	s:STATE_LANCASHIRE = {
+		add_state_trait = state_trait_merseyside
+	}
+
+	# 83_north_america_traits.txt
+	s:STATE_ALASKA = {
+		add_state_trait = state_trait_alaska_range
+		add_state_trait = state_trait_yukon_river
+	}
+	s:STATE_WEST_VIRGINIA = {
+		add_state_trait = state_trait_appalachia
+	}
+	s:STATE_KENTUCKY = {
+		add_state_trait = state_trait_appalachia
+		add_state_trait = state_trait_burley_tobacco
+	}
+	s:STATE_TENNESSEE = {
+		add_state_trait = state_trait_appalachia
+		add_state_trait = state_trait_burley_tobacco
+	}
+	s:STATE_NORTH_CAROLINA = {
+		add_state_trait = state_trait_appalachia
+	}
+	s:STATE_SOUTH_CAROLINA = {
+		add_state_trait = state_trait_appalachia
+	}
+	s:STATE_TEXAS = {
+		add_state_trait = state_trait_big_thicket
+	}
+	s:STATE_LOUISIANA = {
+		add_state_trait = state_trait_mississippi_delta
+		add_state_trait = state_trait_perique_tobacco
+	}
+	s:STATE_UTAH = {
+		add_state_trait = state_trait_great_salt_lake
+		add_state_trait = state_trait_colorado_river
+	}
+	s:STATE_CHIHUAHUA = {
+		add_state_trait = state_trait_chihuahuan_desert
+	}
+	s:STATE_SONORA = {
+		add_state_trait = state_trait_sonoran_desert
+	}
+	s:STATE_NEW_MEXICO = {
+		add_state_trait = state_trait_chihuahuan_desert
+		add_state_trait = state_trait_san_juan_basin
+	}
+	s:STATE_ARIZONA = {
+		add_state_trait = state_trait_sonoran_desert
+		add_state_trait = state_trait_colorado_river
+	}
+	s:STATE_YUKON_TERRITORY = {
+		add_state_trait = state_trait_yukon_river
+	}
+	s:STATE_COLORADO = {
+		add_state_trait = state_trait_colorado_river
+	}
+	s:STATE_NEVADA = {
+		add_state_trait = state_trait_colorado_river
+	}
+	s:STATE_WASHINGTON = {
+		add_state_trait = state_trait_salish_sea
+	}
+	s:STATE_BRITISH_COLUMBIA = {
+		add_state_trait = state_trait_salish_sea
+	}
+	s:STATE_FLORIDA = {
+		add_state_trait = state_trait_tampa_bay
+	}
+	s:STATE_HAWAIIAN_ISLANDS = {
+		add_state_trait = state_trait_pearl_harbor
+	}
+	s:STATE_CALIFORNIA = {
+		add_state_trait = state_trait_san_francisco_bay
+		add_state_trait = state_trait_great_terroir
+		add_state_trait = state_trait_central_valley
+	}
+	s:STATE_MISSOURI = {
+		add_state_trait = state_trait_lead_belt
+	}
+
+	# 84_south_america_traits.txt
+	s:STATE_BAHIA = {
+		add_state_trait = state_trait_sao_francisco_river
+	}
+	s:STATE_MINAS_GERAIS = {
+		add_state_trait = state_trait_sao_francisco_river
+		add_state_trait = state_trait_iron_quadrangle
+	}
+	s:STATE_GOIAS = {
+		add_state_trait = state_trait_sao_francisco_river
+	}
+	s:STATE_BOLIVAR = {
+		add_state_trait = state_trait_gulf_of_paria
+	}
+	s:STATE_SANTIAGO = {
+		add_state_trait = state_trait_valparaiso_bay
+	}
+	s:STATE_RIO_DE_JANEIRO = {
+		add_state_trait = state_trait_guanabara_bay
+	}
+	s:STATE_GUAYANA = {
+		add_state_trait = state_trait_demerara_sugar
+	}
+
+	# 85_western_europe_traits.txt
+	s:STATE_PROVENCE = {
+		add_state_trait = state_trait_alpine_foothills
+		add_state_trait = state_trait_port_hercules
+	}
+	s:STATE_PIEDMONT = {
+		add_state_trait = state_trait_alpine_foothills
+	}
+	s:STATE_RHONE = {
+		add_state_trait = state_trait_alpine_foothills
+		add_state_trait = state_trait_great_terroir
+	}
+	s:STATE_AQUITAINE = {
+		add_state_trait = state_trait_pyrenees
+		add_state_trait = state_trait_garonne_river
+	}
+	s:STATE_LANGUEDOC = {
+		add_state_trait = state_trait_pyrenees
+		add_state_trait = state_trait_garonne_river
+	}
+	s:STATE_BASQUE_COUNTRY = {
+		add_state_trait = state_trait_pyrenees
+		add_state_trait = state_trait_ebro_river
+	}
+	s:STATE_BOHEMIA = {
+		add_state_trait = state_trait_bohemian_forest
+	}
+	s:STATE_BAVARIA = {
+		add_state_trait = state_trait_bohemian_forest
+	}
+	s:STATE_WALLONIA = {
+		add_state_trait = state_trait_meuse_river
+		add_state_trait = state_trait_minette_ore
+	}
+	s:STATE_GELRE = {
+		add_state_trait = state_trait_meuse_river
+		add_state_trait = state_trait_de_kempen
+	}
+	s:STATE_HOLLAND = {
+		add_state_trait = state_trait_meuse_river
+	}
+	s:STATE_HESSE = {
+		add_state_trait = state_trait_main_river
+	}
+	s:STATE_ARAGON = {
+		add_state_trait = state_trait_ebro_river
+	}
+	s:STATE_GUYENNE = {
+		add_state_trait = state_trait_garonne_river
+	}
+	s:STATE_BRITTANY = {
+		add_state_trait = state_trait_roadstead_of_brest
+	}
+	s:STATE_LORRAINE = {
+		add_state_trait = state_trait_minette_ore
+	}
+	s:STATE_FLANDERS = {
+		add_state_trait = state_trait_de_kempen
+	}
+
+
+	# 86_eastern_europe_traits.txt
+	s:STATE_CHELYABINSK = {
+		add_state_trait = state_trait_ural_mountains
+	}
+	s:STATE_UFA = {
+		add_state_trait = state_trait_ural_mountains
+	}
+	s:STATE_URAL = {
+		add_state_trait = state_trait_ural_mountains
+	}
+	s:STATE_PERM = {
+		add_state_trait = state_trait_ural_mountains
+	}
+	s:STATE_NORTHERN_TRANSYLVANIA = {
+		add_state_trait = state_trait_carpathian_mountains
+	}
+	s:STATE_SOUTHERN_TRANSYLVANIA = {
+		add_state_trait = state_trait_carpathian_mountains
+	}
+	s:STATE_EAST_SLOVAKIA = {
+		add_state_trait = state_trait_carpathian_mountains
+	}
+	s:STATE_EAST_GALICIA = {
+		add_state_trait = state_trait_carpathian_mountains
+	}
+	s:STATE_TOMSK = {
+		add_state_trait = state_trait_vasyugan_swamp
+	}
+	s:STATE_INGRIA = {
+		add_state_trait = state_trait_neva_river
+		add_state_trait = state_trait_ladoga_onega_lakes
+	}
+	s:STATE_EAST_KARELIA = {
+		add_state_trait = state_trait_ladoga_onega_lakes
+	}
+	s:STATE_WEST_KARELIA = {
+		add_state_trait = state_trait_ladoga_onega_lakes
+	}
+
+	# 87_africa_traits.txt
+	s:STATE_KORDOFAN = {
+		add_state_trait = state_trait_tundra
+	}
+
+	# 88_near_east_traits.txt
+	s:STATE_SINAI = {
+		add_state_trait = state_trait_tundra
+	}
+
+	# 89_india_traits.txt
+	s:STATE_ORISSA = {
+		add_state_trait = state_trait_tundra
+	}
+
+	# 90_south_east_asia_traits.txt
+	s:STATE_ACEH = {
+		add_state_trait = state_trait_tundra
+	}
+
+	# 91_far_east_traits.txt
+	s:STATE_KANTO = {
+		add_state_trait = state_trait_tundra
+	}
+
+	# 92_oceania_traits.txt
+	s:STATE_TASMANIA = {
+		add_state_trait = state_trait_tundra
+	}
+}
