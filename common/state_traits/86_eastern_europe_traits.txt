@@ -74,7 +74,7 @@ state_trait_north_dvina = {
 }
 
 state_trait_kerch_strait = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	icon = "gfx/interface/icons/state_trait_icons/straits.dds"
 	
 	modifier = {
 		state_infrastructure_add = 10
@@ -82,14 +82,6 @@ state_trait_kerch_strait = {
 }
 
 state_trait_dniester_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 10
-	}
-}
-
-state_trait_don_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
@@ -129,22 +121,6 @@ state_trait_kama_river = {
 	}
 }
 
-state_trait_yenisei_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
-state_trait_irtysh_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
 state_trait_tobol_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
@@ -169,7 +145,7 @@ state_trait_amur_river = {
 	}
 }
 
-state_trait_memel_river = {
+state_trait_neman_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
@@ -187,14 +163,6 @@ state_trait_donets_coalfield = {
 
 state_trait_most_basin = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
-	
-	modifier = {
-		building_coal_mine_throughput_add = 0.1
-	}
-}
-
-state_trait_kuznetsk_basin = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1

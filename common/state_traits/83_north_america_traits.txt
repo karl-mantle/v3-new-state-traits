@@ -80,10 +80,8 @@ state_trait_salish_sea = {
 	
 	modifier = {
 		building_shipyard_throughput_add = 0.1
-		building_military_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
-		state_building_naval_base_max_level_add = 10
 		state_market_access_price_impact = 0.05
 	}
 }
@@ -93,10 +91,8 @@ state_trait_tampa_bay = {
 	
 	modifier = {
 		building_shipyard_throughput_add = 0.1
-		building_military_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
-		state_building_naval_base_max_level_add = 10
 		state_market_access_price_impact = 0.05
 	}
 }
@@ -106,10 +102,8 @@ state_trait_pearl_harbor = {
 	
 	modifier = {
 		building_shipyard_throughput_add = 0.1
-		building_military_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
-		state_building_naval_base_max_level_add = 10
 		state_market_access_price_impact = 0.05
 	}
 }
@@ -119,10 +113,8 @@ state_trait_san_francisco_bay = {
 	
 	modifier = {
 		building_shipyard_throughput_add = 0.1
-		building_military_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
-		state_building_naval_base_max_level_add = 10
 		state_market_access_price_impact = 0.05
 	}
 }
@@ -137,7 +129,7 @@ state_trait_san_juan_basin = {
 }
 
 state_trait_lead_belt = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_lead.dds"
 	
 	modifier = {
 		building_lead_mine_throughput_add = 0.2
@@ -145,7 +137,7 @@ state_trait_lead_belt = {
 }
 
 state_trait_burley_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -153,7 +145,7 @@ state_trait_burley_tobacco = {
 }
 
 state_trait_perique_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
