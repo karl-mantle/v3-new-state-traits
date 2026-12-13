@@ -1,9 +1,9 @@
 {
-  "name": "New State Traits",
+  "name": "v3-new-state-traits",
   "id": "",
   "version": "1.1.0",
   "supported_game_version": "1.15.*",
-  "short_description": "Adds new state traits to the game for more strategic depth.",
+  "short_description": "Extra state traits for Victoria 3, added via a global history file for compatibility with other mods.",
   "tags": [],
   "relationships": [],
   "game_custom_data": {
