@@ -4,13 +4,12 @@
 
  # 82_british_isles_traits.txt
  state_trait_river_thames:0 "River Thames"
- state_trait_great_northern_coalfield:0 "Great Northern Coalfield"
  state_trait_snowdonia:0 "Snowdonia"
  state_trait_killybegs:0 "Killybegs Fishing Grounds"
  state_trait_scapa_flow:0 "Scapa Flow"
  state_trait_cork_harbour:0 "Cork Harbour"
  state_trait_merseyside:0 "Port of Liverpool"
- state_trait_tyneside:0 "Tyneside"
+ state_trait_tyneside:0 "Tyne & Wear"
 
  # 83_north_america_traits.txt
  state_trait_alaska_range:0 "Alaska Range"
@@ -57,8 +56,7 @@
  state_trait_carpathian_mountains:0 "Carpathian Mountains"
  state_trait_vasyugan_swamp:0 "Vasyugan Swamp"
  state_trait_neva_river:0 "Neva River"
- state_trait_ladoga_onega_lakes:0 "Lakes Ladoga and Onega"
- state_trait_lake_onega:0 "Lake Onega"
+ state_trait_ladoga_onega_lakes:0 "Ladoga and Onega Lakes"
  state_trait_oka_river:0 "Oka River"
  state_trait_daugava_river:0 "Daugava River"
  state_trait_north_dvina:0 "Northern Dvina River"
@@ -66,10 +64,6 @@
  state_trait_dniester_river:0 "Dniester River"
  state_trait_vyatka_river:0 "Vyatka River"
  state_trait_vistula_river:0 "Vistula River"
- state_trait_pechora_river:0 "Pechora River"
- state_trait_kama_river:0 "Kama River"
- state_trait_tobol_river:0 "Tobol River"
- state_trait_lena_river:0 "Lena River"
  state_trait_amur_river:0 "Amur River"
  state_trait_neman_river:0 "Neman River"
  state_trait_donets_coalfield:0 "Donets Coalfield"
@@ -98,7 +92,6 @@
  state_trait_mocha:0 "Mocha Coffee"
  state_trait_caspian_sea:0 "Caspian Sea"
  state_trait_bab_el_mandeb:0 "Bab-el-Mandeb"
- state_trait_bosporus_strait:0 "Bosporus Strait"
  state_trait_dardanelles:0 "Dardanelles"
  state_trait_hormuz_strait:0 "Strait of Hormuz"
  state_trait_karun_river:0 "Karun River"
@@ -111,7 +104,6 @@
  # 89_india_traits.txt
  state_trait_pamir_mountains:0 "Pamir Mountains"
  state_trait_hindu_kush:0 "Hindu Kush"
- state_trait_assam_tea:0 "Assam Tea"
  state_trait_darjeeling_tea:0 "Darjeeling Tea"
  state_trait_ceylon_tea:0 "Ceylon Tea"
 
@@ -139,7 +131,6 @@
  state_trait_fushun_coalfield:0 "Fushun Coalfield"
  state_trait_shanxi_coalfields:0 "Shanxi Coalfields"
  state_trait_paktong:0 "Yunnan Paktong Mines"
- state_trait_satsuma_ware:0 "Satsuma Ware"
 
  # 92_oceania_traits.txt
  state_trait_new_guinea_highlands:0 "New Guinea Highlands"

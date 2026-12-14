@@ -2,8 +2,16 @@
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 		
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		building_group_bg_ranching_throughput_add = 0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -11,8 +19,15 @@ state_trait_pyrenees = {
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
-		state_construction_mult = -0.1
-		state_infrastructure_mult = -0.1
+		state_construction_mult = -0.15
+		state_infrastructure_mult = -0.15
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -20,7 +35,7 @@ state_trait_bohemian_forest = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
 	
 	modifier = {
-		building_group_bg_logging_throughput_add = 0.1
+		building_group_bg_logging_throughput_add = 0.15
 	}
 }
 
@@ -72,13 +87,14 @@ state_trait_roadstead_of_brest = {
 	
 	modifier = {
 		building_shipyard_throughput_add = 0.15
-		building_port_throughput_add = 0.1
-		state_trade_capacity_mult = 0.2
+		building_port_throughput_add = 0.15
+		state_trade_capacity_mult = 0.15
+		state_market_access_price_impact = 0.05
 	}
 }
 
 state_trait_minette_ore = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_iron_mine_throughput_add = -0.1

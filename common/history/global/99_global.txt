@@ -20,8 +20,11 @@ GLOBAL = {
 		add_state_trait = state_trait_river_thames
 	}
 	s:STATE_YORKSHIRE = {
-		add_state_trait = state_trait_great_northern_coalfield
+		add_state_trait = state_trait_north_sea_fishing
 		add_state_trait = state_trait_tyneside
+	}
+	s:STATE_MIDLANDS = {
+		add_state_trait = state_trait_north_sea_fishing
 	}
 	s:STATE_WALES = {
 		add_state_trait = state_trait_snowdonia
@@ -51,7 +54,7 @@ GLOBAL = {
 		add_state_trait = state_trait_appalachia
 	}
 	s:STATE_KENTUCKY = {
-		add_state_trait = state_trait_appalachia
+		remove_state_trait = state_trait_appalachian_coal
 		add_state_trait = state_trait_burley_tobacco
 	}
 	s:STATE_TENNESSEE = {
@@ -170,6 +173,12 @@ GLOBAL = {
 		add_state_trait = state_trait_pyrenees
 		add_state_trait = state_trait_ebro_river
 	}
+	s:STATE_CATALONIA = {
+		add_state_trait = state_trait_pyrenees
+	}
+	s:STATE_ARAGON = {
+		add_state_trait = state_trait_pyrenees
+	}
 	s:STATE_BOHEMIA = {
 		add_state_trait = state_trait_bohemian_forest
 	}
@@ -205,6 +214,9 @@ GLOBAL = {
 	s:STATE_FLANDERS = {
 		add_state_trait = state_trait_de_kempen
 	}
+	s:STATE_STYRIA = {
+		add_state_trait = state_trait_alpine_foothills
+	}
 
 	# 86_eastern_europe_traits.txt
 	s:STATE_URAL = {
@@ -218,7 +230,6 @@ GLOBAL = {
 	}
 	s:STATE_PERM = {
 		add_state_trait = state_trait_ural_mountains
-		add_state_trait = state_trait_kama_river
 	}
 	s:STATE_NORTHERN_TRANSYLVANIA = {
 		add_state_trait = state_trait_carpathian_mountains
@@ -282,9 +293,6 @@ GLOBAL = {
 	s:STATE_VYATKA = {
 		add_state_trait = state_trait_vyatka_river
 	}
-	s:STATE_KAZAN = {
-		add_state_trait = state_trait_kama_river
-	}
 	s:STATE_WEST_GALICIA = {
 		add_state_trait = state_trait_vistula_river
 	}
@@ -296,18 +304,6 @@ GLOBAL = {
 	}
 	s:STATE_WEST_PRUSSIA = {
 		add_state_trait = state_trait_vistula_river
-	}
-	s:STATE_NENETSIA = {
-		add_state_trait = state_trait_pechora_river
-	}
-	s:STATE_TOBOLSK = {
-		add_state_trait = state_trait_tobol_river
-	}
-	s:STATE_YAKUTSK = {
-		add_state_trait = state_trait_lena_river
-	}
-	s:STATE_IRKUTSK = {
-		add_state_trait = state_trait_lena_river
 	}
 	s:STATE_AMUR = {
 		add_state_trait = state_trait_amur_river
@@ -377,7 +373,6 @@ GLOBAL = {
 	}
 	s:STATE_VRYSTAAT = {
 		add_state_trait = state_trait_orange_river
-		add_state_trait = state_trait_vaal_river
 	}
 	s:STATE_TRANSVAAL = {
 		add_state_trait = state_trait_vaal_river
@@ -444,8 +439,14 @@ GLOBAL = {
 	s:STATE_WESTERN_THRACE = {
 		add_state_trait = state_trait_oriental_tobacco
 	}
-	s:STATE_TRABZON = {
+	s:STATE_KONYA = {
 		add_state_trait = state_trait_oriental_tobacco
+	}
+	s:STATE_ARMENIA = {
+		add_state_trait = state_trait_caucasus_mountains
+	}
+	s:STATE_ELIZABETPOL = {
+		add_state_trait = state_trait_caucasus_mountains
 	}
 
 	# 89_india_traits.txt
@@ -466,6 +467,9 @@ GLOBAL = {
 	}
 	s:STATE_CEYLON = {
 		add_state_trait = state_trait_ceylon_tea
+	}
+	s:STATE_KASHMIR = {
+		add_state_trait = state_trait_hindu_kush
 	}
 
 	# 90_south_east_asia_traits.txt
@@ -560,9 +564,6 @@ GLOBAL = {
 	}
 	s:STATE_YUNNAN = {
 		add_state_trait = state_trait_paktong
-	}
-	s:STATE_KYUSHU = {
-		add_state_trait = state_trait_satsuma_ware
 	}
 
 	# 92_oceania_traits.txt

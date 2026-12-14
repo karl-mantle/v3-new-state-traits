@@ -5,4 +5,11 @@
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }

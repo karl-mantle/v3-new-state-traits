@@ -5,6 +5,13 @@
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_carpathian_mountains = {
@@ -14,6 +21,13 @@ state_trait_carpathian_mountains = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_vasyugan_swamp = {
@@ -21,7 +35,7 @@ state_trait_vasyugan_swamp = {
 	
 	modifier = {
 		building_group_bg_logging_throughput_add = 0.1
-		goods_output_hardwood_mult = 0.1
+		goods_output_hardwood_mult = 0.25
 	}
 }
 
@@ -41,14 +55,6 @@ state_trait_ladoga_onega_lakes = {
 	}
 }
 
-state_trait_lake_onega = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
 state_trait_oka_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
@@ -61,7 +67,7 @@ state_trait_daugava_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
-		state_infrastructure_add = 10
+		state_infrastructure_add = 15
 	}
 }
 
@@ -85,7 +91,7 @@ state_trait_dniester_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
-		state_infrastructure_add = 10
+		state_infrastructure_add = 15
 	}
 }
 
@@ -93,7 +99,7 @@ state_trait_vyatka_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
-		state_infrastructure_add = 5
+		state_infrastructure_add = 10
 	}
 }
 
@@ -105,43 +111,11 @@ state_trait_vistula_river = {
 	}
 }
 
-state_trait_pechora_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
-state_trait_kama_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 10
-	}
-}
-
-state_trait_tobol_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
-state_trait_lena_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 5
-	}
-}
-
 state_trait_amur_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
-		state_infrastructure_add = 5
+		state_infrastructure_add = 10
 	}
 }
 
@@ -154,7 +128,7 @@ state_trait_neman_river = {
 }
 
 state_trait_donets_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -162,7 +136,7 @@ state_trait_donets_coalfield = {
 }
 
 state_trait_most_basin = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -170,15 +144,15 @@ state_trait_most_basin = {
 }
 
 state_trait_joachimsthal = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/turquoise.dds"
 	
 	modifier = {
-		building_gold_mine_throughput_add = 0.1
+		building_gold_mine_throughput_add = 0.15
 	}
 }
 
 state_trait_kryvbas = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_iron_mine_throughput_add = 0.1

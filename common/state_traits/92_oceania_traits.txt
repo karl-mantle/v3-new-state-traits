@@ -2,7 +2,15 @@
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		state_construction_mult = -0.2
 		state_infrastructure_mult = -0.2
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 

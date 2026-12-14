@@ -2,8 +2,16 @@
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		building_group_bg_ranching_throughput_add = 0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -14,6 +22,13 @@ state_trait_bukit_barisan = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_kalimantan_range = {
@@ -23,15 +38,22 @@ state_trait_kalimantan_range = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_west_javan_rainforest = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"	
 	
 	modifier = {
-		goods_output_hardwood_mult = 0.25
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
+		goods_output_hardwood_mult = 0.25
 	}
 }
 
@@ -39,9 +61,9 @@ state_trait_sumatran_rainforest = {
 	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"	
 	
 	modifier = {
-		goods_output_hardwood_mult = 0.25
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
+		goods_output_hardwood_mult = 0.25
 	}
 }
 
@@ -49,7 +71,7 @@ state_trait_irrawaddy_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
-		state_infrastructure_add = 15
+		state_infrastructure_add = 10
 	}
 }
 
@@ -65,6 +87,7 @@ state_trait_balikpapan_bay = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
@@ -75,6 +98,7 @@ state_trait_sunda_kelapa = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05

@@ -2,8 +2,15 @@
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
-		state_construction_mult = -0.1
+		state_construction_mult = -0.2
 		state_infrastructure_mult = -0.2
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -14,6 +21,13 @@ state_trait_central_mountain_range = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_japanese_alps = {
@@ -23,6 +37,13 @@ state_trait_japanese_alps = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_baikal_mountains = {
@@ -30,7 +51,14 @@ state_trait_baikal_mountains = {
 	
 	modifier = {
 		state_construction_mult = -0.1
-		state_infrastructure_mult = -0.2
+		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -41,13 +69,21 @@ state_trait_sredinny_range = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 state_trait_songliao_plain = {
 	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
 	
 	modifier = {
-		building_group_bg_wheat_farms_throughput_add = 0.1
+		building_group_bg_agriculture_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1
 	}
 }
 
@@ -55,8 +91,8 @@ state_trait_central_plains = {
 	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
 	
 	modifier = {
-		building_group_bg_rice_farms_throughput_add = 0.1
-		building_group_bg_wheat_farms_throughput_add = 0.1
+		building_group_bg_agriculture_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1
 	}
 }
 
@@ -73,6 +109,7 @@ state_trait_osaka_bay = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
@@ -80,7 +117,7 @@ state_trait_osaka_bay = {
 }
 
 state_trait_fushun_coalfield = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -88,7 +125,7 @@ state_trait_fushun_coalfield = {
 }
 
 state_trait_shanxi_coalfields = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -96,17 +133,9 @@ state_trait_shanxi_coalfields = {
 }
 
 state_trait_paktong = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.2
-	}
-}
-
-state_trait_satsuma_ware = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_porcelain.dds"
-	
-	modifier = {
-		goods_output_porcelain_mult = 0.1
 	}
 }

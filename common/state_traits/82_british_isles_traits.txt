@@ -6,25 +6,25 @@
 	}
 }
 
-state_trait_great_northern_coalfield = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
-	
-	modifier = {
-		building_coal_mine_throughput_add = 0.1
-	}
-}
-
 state_trait_snowdonia = {
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
-		state_infrastructure_mult = -0.1
 		building_group_bg_ranching_throughput_add = 0.1
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
 state_trait_killybegs = {
-	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_fish.dds"
 	
 	modifier = {
 		building_group_bg_fishing_throughput_add = 0.2
@@ -32,10 +32,14 @@ state_trait_killybegs = {
 }
 
 state_trait_scapa_flow = {
-	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	icon = "gfx/interface/icons/state_trait_icons/fjords.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
+		#state_building_naval_administration_max_level_add = 3
+		goods_output_electricity_mult = 0.2
+		state_market_access_price_impact = 0.05
 	}
 }
 
@@ -45,6 +49,7 @@ state_trait_cork_harbour = {
 	modifier = {
 		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
+		#state_building_naval_administration_max_level_add = 3
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
 	}
@@ -54,8 +59,9 @@ state_trait_merseyside = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
-		building_shipyard_throughput_add = 0.1
-		building_port_throughput_add = 0.1
+		building_shipyard_throughput_add = 0.15
+		building_port_throughput_add = 0.15
+		#state_building_naval_administration_max_level_add = 3
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
 	}
@@ -65,8 +71,9 @@ state_trait_tyneside = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
-		building_shipyard_throughput_add = 0.1
-		building_port_throughput_add = 0.1
+		building_shipyard_throughput_add = 0.15
+		building_port_throughput_add = 0.15
+		#state_building_naval_administration_max_level_add = 3
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
 	}

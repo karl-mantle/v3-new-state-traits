@@ -1,5 +1,5 @@
 ﻿state_trait_mocha = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_coffee.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
 	
 	modifier = {
 		building_coffee_plantation_throughput_add = 0.2
@@ -18,17 +18,10 @@ state_trait_bab_el_mandeb = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
-	}
-}
-
-state_trait_bosporus_strait = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 15
 	}
 }
 
@@ -47,6 +40,7 @@ state_trait_hormuz_strait = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
+		building_shipyard_throughput_add = 0.1
 		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
@@ -78,25 +72,25 @@ state_trait_ishim_river = {
 }
 
 state_trait_alborz_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
-		building_coal_mine_throughput_add = 0.1
+		building_coal_mine_throughput_add = 0.15
 	}
 }
 
 state_trait_latakia_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
 	
 	modifier = {
-		goods_output_tobacco_mult = 0.1
+		building_tobacco_plantation_throughput_add = 0.15
 	}
 }
 
 state_trait_oriental_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
 	
 	modifier = {
-		goods_output_tobacco_mult = 0.1
+		building_tobacco_plantation_throughput_add = 0.15
 	}
 }

@@ -2,8 +2,17 @@
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		building_group_bg_agriculture_throughput_add = -0.2
 		state_construction_mult = -0.2
 		state_infrastructure_mult = -0.2
+		state_migration_pull_mult = -0.25
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -13,6 +22,13 @@ state_trait_appalachia = {
 	modifier = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
+	}
+	
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -28,6 +44,7 @@ state_trait_mississippi_delta = {
 	icon = "gfx/interface/icons/state_trait_icons/swamp.dds"
 	
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		building_cotton_plantation_throughput_add = 0.1
 	}
@@ -45,8 +62,10 @@ state_trait_chihuahuan_desert = {
 	icon = "gfx/interface/icons/state_trait_icons/dry_climate.dds"
 	
 	modifier = {
-		building_group_bg_agriculture_throughput_add = -0.1
-		building_group_bg_plantations_throughput_add = -0.1
+		building_group_bg_agriculture_throughput_add = -0.2
+		building_group_bg_plantations_throughput_add = -0.2
+		state_construction_mult = -0.25
+		state_infrastructure_mult = -0.25
 	}
 }
 
@@ -54,8 +73,10 @@ state_trait_sonoran_desert = {
 	icon = "gfx/interface/icons/state_trait_icons/dry_climate.dds"
 	
 	modifier = {
-		building_group_bg_agriculture_throughput_add = -0.1
-		building_group_bg_plantations_throughput_add = -0.1
+		building_group_bg_agriculture_throughput_add = -0.2
+		building_group_bg_plantations_throughput_add = -0.2
+		state_construction_mult = -0.25
+		state_infrastructure_mult = -0.25
 	}
 }
 
@@ -123,21 +144,22 @@ state_trait_san_juan_basin = {
 	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
 	
 	modifier = {
-		building_group_bg_agriculture_throughput_add = 0.2
-		building_group_bg_plantations_throughput_add = 0.2
+		building_group_bg_agriculture_throughput_add = 0.05
+		building_group_bg_ranching_throughput_add = 0.05
+		building_group_bg_plantations_throughput_add = 0.15
 	}
 }
 
 state_trait_lead_belt = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_lead.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
 	
 	modifier = {
-		building_lead_mine_throughput_add = 0.2
+		building_lead_mine_throughput_add = 0.15
 	}
 }
 
 state_trait_burley_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -145,7 +167,7 @@ state_trait_burley_tobacco = {
 }
 
 state_trait_perique_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
