@@ -54,7 +54,7 @@ GLOBAL = {
 		add_state_trait = state_trait_appalachia
 	}
 	s:STATE_KENTUCKY = {
-		remove_state_trait = state_trait_appalachian_coal
+		add_state_trait = state_trait_appalachia
 		add_state_trait = state_trait_burley_tobacco
 	}
 	s:STATE_TENNESSEE = {

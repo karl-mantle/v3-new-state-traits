@@ -57,22 +57,6 @@ state_trait_african_savanna = {
 	}
 }
 
-state_trait_blue_nile_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 15
-	}
-}
-
-state_trait_white_nile_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 15
-	}
-}
-
 state_trait_orange_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
