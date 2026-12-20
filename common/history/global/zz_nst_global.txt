@@ -1,7 +1,7 @@
 ﻿# This is executed last among all history
 GLOBAL = {
 
-	# nst_00_generic_traits.txt
+	# 00_generic_traits.txt
 	s:STATE_GOIAS = {
 		add_state_trait = state_trait_laterite_soils # Cerrado
 	}
@@ -15,7 +15,7 @@ GLOBAL = {
 		add_state_trait = state_trait_laterite_soils # inland Odisha uplands
 	}
 
-	# nst_01_scandinavia_traits.txt
+	# 01_scandinavia_traits.txt
 	s:STATE_NORTHERN_NORWAY = {
 		add_state_trait = state_trait_scandes
 	}
@@ -31,7 +31,7 @@ GLOBAL = {
 		add_state_trait = state_trait_scandes
 	}
 
-	# nst_02_british_isles_traits.txt
+	# 02_british_isles_traits.txt
 	s:STATE_HOME_COUNTIES = {
 		add_state_trait = state_trait_river_thames
 	}
@@ -60,7 +60,7 @@ GLOBAL = {
 		add_state_trait = state_trait_merseyside
 	}
 
-	# nst_03_north_america_traits.txt
+	# 03_north_america_traits.txt
 	s:STATE_ALASKA = {
 		remove_state_trait = state_trait_siberian_terrain
 		add_state_trait = state_trait_alaska_range
@@ -153,7 +153,7 @@ GLOBAL = {
 		add_state_trait = state_trait_northwoods
 	}
 
-	# nst_04_south_america_traits.txt
+	# 04_south_america_traits.txt
 	s:STATE_BAHIA = {
 		add_state_trait = state_trait_sao_francisco_river
 	}
@@ -187,7 +187,7 @@ GLOBAL = {
 		add_state_trait = state_trait_atacama_trench
 	}
 
-	# nst_05_western_europe_traits.txt
+	# 05_western_europe_traits.txt
 	s:STATE_PROVENCE = {
 		remove_state_trait = state_trait_natural_harbors
 		add_state_trait = state_trait_alpine_foothills
@@ -267,7 +267,7 @@ GLOBAL = {
 		add_state_trait = state_trait_zuiderzee
 	}
 
-	# nst_06_eastern_europe_traits.txt
+	# 06_eastern_europe_traits.txt
 	s:STATE_URAL = {
 		add_state_trait = state_trait_ural_mountains
 	}
@@ -380,7 +380,7 @@ GLOBAL = {
 		add_state_trait = state_trait_kryvbas
 	}
 
-	# nst_07_africa_traits.txt
+	# 07_africa_traits.txt
 	s:STATE_UGANDA = {
 		add_state_trait = state_trait_albertine_rift
 	}
@@ -441,7 +441,7 @@ GLOBAL = {
 		add_state_trait = state_trait_great_karoo
 	}
 
-	# nst_08_near_east_traits.txt
+	# 08_near_east_traits.txt
 	s:STATE_YEMEN = {
 		add_state_trait = state_trait_mocha
 		add_state_trait = state_trait_bab_el_mandeb
@@ -512,7 +512,7 @@ GLOBAL = {
 		add_state_trait = state_trait_north_anatolian_fault
 	}
 
-	# nst_09_india_traits.txt
+	# 09_india_traits.txt
 	s:STATE_TAJIKISTAN = {
 		add_state_trait = state_trait_pamir_mountains
 	}
@@ -554,7 +554,7 @@ GLOBAL = {
 		add_state_trait = state_trait_thar_desert
 	}
 
-	# nst_10_south_east_asia_traits.txt
+	# 10_south_east_asia_traits.txt
 	s:STATE_ARAKAN = {
 		add_state_trait = state_trait_arakan
 	}
@@ -597,7 +597,7 @@ GLOBAL = {
 		add_state_trait = state_trait_red_river_delta
 	}
 
-	# nst_11_far_east_asia_traits.txt
+	# 11_far_east_asia_traits.txt
 	s:STATE_FORMOSA = {
 		add_state_trait = state_trait_central_mountain_range
 	}
@@ -683,7 +683,7 @@ GLOBAL = {
 		add_state_trait = state_trait_yangtze_floodplain
 	}
 
-	# nst_12_oceania_traits.txt
+	# 12_oceania_traits.txt
 	s:STATE_EASTERN_NEW_GUINEA = {
 		add_state_trait = state_trait_new_guinea_highlands
 	}

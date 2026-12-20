@@ -1,12 +1,12 @@
 ﻿l_english:
- # nst_00_generic_traits.txt
+ # 00_generic_traits.txt
  state_trait_laterite_soils:0 "Laterite Soils"
 
- # nst_01_scandinavia_traits.txt
+ # 01_scandinavia_traits.txt
  state_trait_scandes:0 "Scandinavian Mountains"
  state_trait_kiruna:0 "Kiruna"
 
- # nst_02_british_isles_traits.txt
+ # 02_british_isles_traits.txt
  state_trait_river_thames:0 "River Thames"
  state_trait_snowdonia:0 "Snowdonia"
  state_trait_killybegs:0 "Killybegs Fishing Grounds"
@@ -15,7 +15,7 @@
  state_trait_merseyside:0 "Port of Liverpool"
  state_trait_tyneside:0 "Tyne & Wear"
 
- # nst_03_north_america_traits.txt
+ # 03_north_america_traits.txt
  state_trait_alaska_range:0 "Alaska Range"
  state_trait_appalachia:0 "Appalachian Mountains"
  state_trait_big_thicket:0 "Big Thicket"
@@ -39,7 +39,7 @@
  state_trait_mesabi_range:0 "Mesabi Range"
  state_trait_gulf_coast_salt_domes:0 "Gulf Coast Salt Domes"
 
- # nst_04_south_america_traits.txt
+ # 04_south_america_traits.txt
  state_trait_sao_francisco_river:0 "São Francisco River"
  state_trait_gulf_of_paria:0 "Gulf of Paria"
  state_trait_valparaiso_bay:0 "Bay of Valparaíso"
@@ -48,7 +48,7 @@
  state_trait_demerara_sugar:0 "Demerara Sugar"
  state_trait_atacama_trench:0 "Atacama Trench"
 
- # nst_05_western_europe_traits.txt
+ # 05_western_europe_traits.txt
  state_trait_alpine_foothills:0 "Alpine Foothills"
  state_trait_pyrenees:0 "Pyrenees"
  state_trait_bohemian_forest:0 "Bohemian Forest"
@@ -63,7 +63,7 @@
  state_trait_strait_of_messina:0 "Strait of Messina"
  state_trait_zuiderzee:0 "Zuiderzee"
 
- # nst_06_eastern_europe_traits.txt
+ # 06_eastern_europe_traits.txt
  state_trait_ural_mountains:0 "Ural Mountains"
  state_trait_carpathian_mountains:0 "Carpathian Mountains"
  state_trait_vasyugan_swamp:0 "Vasyugan Swamp"
@@ -83,7 +83,7 @@
  state_trait_joachimsthal:0 "Joachimsthal Mines"
  state_trait_kryvbas:0 "Kryvbas Iron Basin"
 
- # nst_07_africa_traits.txt
+ # 07_africa_traits.txt
  state_trait_albertine_rift:0 "Albertine Rift"
  state_trait_ethiopian_highlands:0 "Ethiopian Highlands"
  state_trait_kalahari_desert:0 "Kalahari Desert"
@@ -100,7 +100,7 @@
  state_trait_serengeti:0 "Serengeti Plains"
  state_trait_witwatersrand:0 "Witwatersrand"
 
- # nst_08_near_east_traits.txt
+ # 08_near_east_traits.txt
  state_trait_mocha:0 "Mocha Coffee"
  state_trait_caspian_sea:0 "Caspian Sea"
  state_trait_bab_el_mandeb:0 "Bab-el-Mandeb"
@@ -114,7 +114,7 @@
  state_trait_oriental_tobacco:0 "Oriental Tobacco"
  state_trait_north_anatolian_fault:0 "North Anatolian Fault"
 
- # nst_09_india_traits.txt
+ # 09_india_traits.txt
  state_trait_pamir_mountains:0 "Pamir Mountains"
  state_trait_hindu_kush:0 "Hindu Kush"
  state_trait_darjeeling_tea:0 "Darjeeling Tea"
@@ -124,7 +124,7 @@
  state_trait_deccan_plateau:0 "Deccan Plateau"
  state_trait_thar_desert:0 "Thar Desert"
 
- # nst_10_south_east_asia_traits.txt
+ # 10_south_east_asia_traits.txt
  state_trait_arakan:0 "Arakan Mountains"
  state_trait_bukit_barisan:0 "Barisan Mountains"
  state_trait_kalimantan_range:0 "Kalimantan Highlands"
@@ -136,7 +136,7 @@
  state_trait_sunda_kelapa:0 "Sunda Kelapa"
  state_trait_red_river_delta:0 "Red River Delta"
 
- # nst_11_far_east_asia_traits.txt
+ # 11_far_east_asia_traits.txt
  state_trait_tian_shan:0 "Tian Shan"
  state_trait_central_mountain_range:0 "Central Mountain Range"
  state_trait_japanese_alps:0 "Japanese Alps"
@@ -152,7 +152,7 @@
  state_trait_chinas_sorrow:0 "China's Sorrow"
  state_trait_yangtze_floodplain:0 "Yangtze Floodplain"
 
- # nst_12_oceania_traits.txt
+ # 12_oceania_traits.txt
  state_trait_new_guinea_highlands:0 "New Guinea Highlands"
  state_trait_sydney_harbour:0 "Sydney Harbour"
  state_trait_victorian_bush:0 "Victorian Bush"
