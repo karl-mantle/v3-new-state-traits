@@ -54,3 +54,11 @@ state_trait_demerara_sugar = {
 		building_sugar_plantation_throughput_add = 0.15
 	}
 }
+
+state_trait_atacama_trench = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		state_harvest_condition_earthquake_impact_mult = 0.25
+	}
+}

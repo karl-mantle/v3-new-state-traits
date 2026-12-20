@@ -1,0 +1,92 @@
+﻿state_trait_pamir_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
+}
+
+state_trait_hindu_kush = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
+}
+
+state_trait_darjeeling_tea = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	
+	modifier = {
+		building_tea_plantation_throughput_add = 0.2
+	}
+}
+
+state_trait_ceylon_tea = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	
+	modifier = {
+		building_tea_plantation_throughput_add = 0.2
+	}
+}
+
+state_trait_bolan_pass = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
+	modifier = {
+		building_railway_throughput_add = 0.1
+		state_harvest_condition_earthquake_impact_mult = 0.25
+	}
+}
+
+state_trait_khyber_pass = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
+	modifier = {
+		building_railway_throughput_add = 0.1
+		state_tax_collection_mult = -0.1 # Afridi tolls and British subsidies to keep the pass open
+	}
+
+	# RAF "air control" of the frontier from 1919 finally brought the tribal areas to heel: -10% becomes +10%
+	technology_modifier = {
+		technologies = { military_aviation }
+		modifier = {
+			state_tax_collection_mult = 0.2
+		}
+	}
+}
+
+state_trait_deccan_plateau = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		building_cotton_plantation_throughput_add = 0.15 # black cotton soil (regur)
+		state_harvest_condition_drought_impact_mult = 0.25 # Great Famine of 1876-78
+	}
+}
+
+state_trait_thar_desert = {
+	icon = "gfx/interface/icons/state_trait_icons/dry_climate.dds"
+
+	modifier = {
+		building_group_bg_ranching_throughput_add = 0.1 # camel, sheep and Marwari horse herding
+		state_harvest_condition_drought_impact_mult = 0.25 # Chhappania famine of 1899-1900
+		state_harvest_condition_heatwave_impact_mult = 0.25 # Phalodi, 51 °C
+	}
+}

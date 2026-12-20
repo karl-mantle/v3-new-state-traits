@@ -1,6 +1,6 @@
-﻿state_trait_alpine_foothills = {
+﻿state_trait_arakan = {
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
-		
+	
 	modifier = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
@@ -15,12 +15,12 @@
 	}
 }
 
-state_trait_pyrenees = {
+state_trait_bukit_barisan = {
 	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
-		state_construction_mult = -0.15
-		state_infrastructure_mult = -0.15
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
 	}
 
 	technology_modifier = {
@@ -31,15 +31,43 @@ state_trait_pyrenees = {
 	}
 }
 
-state_trait_bohemian_forest = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
+state_trait_kalimantan_range = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
-		building_group_bg_logging_throughput_add = 0.15
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
-state_trait_meuse_river = {
+state_trait_west_javan_rainforest = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"	
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+		goods_output_hardwood_mult = 0.25
+	}
+}
+
+state_trait_sumatran_rainforest = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"	
+	
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+		goods_output_hardwood_mult = 0.25
+	}
+}
+
+state_trait_irrawaddy_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
@@ -47,7 +75,7 @@ state_trait_meuse_river = {
 	}
 }
 
-state_trait_main_river = {
+state_trait_salween_river = {
 	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 	
 	modifier = {
@@ -55,23 +83,7 @@ state_trait_main_river = {
 	}
 }
 
-state_trait_ebro_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 10
-	}
-}
-
-state_trait_garonne_river = {
-	icon = "gfx/interface/icons/state_trait_icons/river.dds"
-	
-	modifier = {
-		state_infrastructure_add = 10
-	}
-}
-
-state_trait_port_hercules = {
+state_trait_balikpapan_bay = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
@@ -82,29 +94,21 @@ state_trait_port_hercules = {
 	}
 }
 
-state_trait_roadstead_of_brest = {
+state_trait_sunda_kelapa = {
 	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
 	
 	modifier = {
-		building_shipyard_throughput_add = 0.15
-		building_port_throughput_add = 0.15
+		building_shipyard_throughput_add = 0.1
+		building_port_throughput_add = 0.1
 		state_trade_capacity_mult = 0.15
 		state_market_access_price_impact = 0.05
 	}
 }
+state_trait_red_river_delta = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
 
-state_trait_minette_ore = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
-	
 	modifier = {
-		building_iron_mine_throughput_add = -0.1
-	}
-}
-
-state_trait_de_kempen = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_grazing.dds"
-	
-	modifier = {
-		building_group_bg_ranching_throughput_add = 0.1
+		building_rice_farm_throughput_add = 0.15
+		state_harvest_condition_flood_impact_mult = 0.25
 	}
 }

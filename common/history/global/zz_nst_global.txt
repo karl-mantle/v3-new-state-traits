@@ -1,7 +1,21 @@
 ﻿# This is executed last among all history
 GLOBAL = {
 
-	# 81_scandinavia_traits.txt
+	# nst_00_generic_traits.txt
+	s:STATE_GOIAS = {
+		add_state_trait = state_trait_laterite_soils # Cerrado
+	}
+	s:STATE_NAKHON_RATCHASIMA = {
+		add_state_trait = state_trait_laterite_soils # Khorat Plateau
+	}
+	s:STATE_GUINEA = {
+		add_state_trait = state_trait_laterite_soils # Futa Jallon
+	}
+	s:STATE_ORISSA = {
+		add_state_trait = state_trait_laterite_soils # inland Odisha uplands
+	}
+
+	# nst_01_scandinavia_traits.txt
 	s:STATE_NORTHERN_NORWAY = {
 		add_state_trait = state_trait_scandes
 	}
@@ -12,10 +26,12 @@ GLOBAL = {
 		add_state_trait = state_trait_scandes
 	}
 	s:STATE_NORRLAND = {
+		remove_state_trait = state_trait_malmberget
+		add_state_trait = state_trait_kiruna
 		add_state_trait = state_trait_scandes
 	}
 
-	# 82_british_isles_traits.txt
+	# nst_02_british_isles_traits.txt
 	s:STATE_HOME_COUNTIES = {
 		add_state_trait = state_trait_river_thames
 	}
@@ -44,7 +60,7 @@ GLOBAL = {
 		add_state_trait = state_trait_merseyside
 	}
 
-	# 83_north_america_traits.txt
+	# nst_03_north_america_traits.txt
 	s:STATE_ALASKA = {
 		remove_state_trait = state_trait_siberian_terrain
 		add_state_trait = state_trait_alaska_range
@@ -68,9 +84,11 @@ GLOBAL = {
 		add_state_trait = state_trait_appalachia
 	}
 	s:STATE_TEXAS = {
+		add_state_trait = state_trait_gulf_coast_salt_domes
 		add_state_trait = state_trait_big_thicket
 	}
 	s:STATE_LOUISIANA = {
+		add_state_trait = state_trait_gulf_coast_salt_domes
 		add_state_trait = state_trait_mississippi_delta
 		add_state_trait = state_trait_perique_tobacco
 	}
@@ -117,14 +135,25 @@ GLOBAL = {
 		add_state_trait = state_trait_pearl_harbor
 	}
 	s:STATE_CALIFORNIA = {
+		add_state_trait = state_trait_chaparral
 		add_state_trait = state_trait_san_francisco_bay
-		add_state_trait = state_trait_great_terroir
+		add_state_trait = state_trait_san_andreas_fault
 	}
 	s:STATE_MISSOURI = {
 		add_state_trait = state_trait_lead_belt
 	}
+	s:STATE_WISCONSIN = {
+		add_state_trait = state_trait_northwoods
+	}
+	s:STATE_MICHIGAN = {
+		add_state_trait = state_trait_northwoods
+	}
+	s:STATE_MINNESOTA = {
+		add_state_trait = state_trait_mesabi_range
+		add_state_trait = state_trait_northwoods
+	}
 
-	# 84_south_america_traits.txt
+	# nst_04_south_america_traits.txt
 	s:STATE_BAHIA = {
 		add_state_trait = state_trait_sao_francisco_river
 	}
@@ -139,6 +168,7 @@ GLOBAL = {
 		add_state_trait = state_trait_gulf_of_paria
 	}
 	s:STATE_SANTIAGO = {
+		add_state_trait = state_trait_atacama_trench
 		add_state_trait = state_trait_valparaiso_bay
 	}
 	s:STATE_RIO_DE_JANEIRO = {
@@ -147,8 +177,17 @@ GLOBAL = {
 	s:STATE_GUAYANA = {
 		add_state_trait = state_trait_demerara_sugar
 	}
+	s:STATE_AREQUIPA = {
+		add_state_trait = state_trait_atacama_trench
+	}
+	s:STATE_TARAPACA = {
+		add_state_trait = state_trait_atacama_trench
+	}
+	s:STATE_LOS_RIOS = {
+		add_state_trait = state_trait_atacama_trench
+	}
 
-	# 85_western_europe_traits.txt
+	# nst_05_western_europe_traits.txt
 	s:STATE_PROVENCE = {
 		remove_state_trait = state_trait_natural_harbors
 		add_state_trait = state_trait_alpine_foothills
@@ -194,6 +233,7 @@ GLOBAL = {
 		add_state_trait = state_trait_de_kempen
 	}
 	s:STATE_HOLLAND = {
+		add_state_trait = state_trait_zuiderzee
 		add_state_trait = state_trait_meuse_river
 	}
 	s:STATE_HESSE = {
@@ -217,8 +257,17 @@ GLOBAL = {
 	s:STATE_STYRIA = {
 		add_state_trait = state_trait_alpine_foothills
 	}
+	s:STATE_CALABRIA = {
+		add_state_trait = state_trait_strait_of_messina
+	}
+	s:STATE_SICILY = {
+		add_state_trait = state_trait_strait_of_messina
+	}
+	s:STATE_FRIESLAND = {
+		add_state_trait = state_trait_zuiderzee
+	}
 
-	# 86_eastern_europe_traits.txt
+	# nst_06_eastern_europe_traits.txt
 	s:STATE_URAL = {
 		add_state_trait = state_trait_ural_mountains
 	}
@@ -331,7 +380,7 @@ GLOBAL = {
 		add_state_trait = state_trait_kryvbas
 	}
 
-	# 87_africa_traits.txt
+	# nst_07_africa_traits.txt
 	s:STATE_UGANDA = {
 		add_state_trait = state_trait_albertine_rift
 	}
@@ -369,12 +418,14 @@ GLOBAL = {
 		add_state_trait = state_trait_african_savanna
 	}
 	s:STATE_NORTHERN_CAPE = {
+		add_state_trait = state_trait_great_karoo
 		add_state_trait = state_trait_orange_river
 	}
 	s:STATE_VRYSTAAT = {
 		add_state_trait = state_trait_orange_river
 	}
 	s:STATE_TRANSVAAL = {
+		add_state_trait = state_trait_witwatersrand
 		add_state_trait = state_trait_vaal_river
 	}
 	s:STATE_YORUBA_STATES = {
@@ -386,8 +437,11 @@ GLOBAL = {
 	s:STATE_CAPE_COLONY = {
 		add_state_trait = state_trait_rooibos_tea
 	}
+	s:STATE_EASTERN_CAPE = {
+		add_state_trait = state_trait_great_karoo
+	}
 
-	# 88_near_east_traits.txt
+	# nst_08_near_east_traits.txt
 	s:STATE_YEMEN = {
 		add_state_trait = state_trait_mocha
 		add_state_trait = state_trait_bab_el_mandeb
@@ -445,11 +499,20 @@ GLOBAL = {
 	s:STATE_ARMENIA = {
 		add_state_trait = state_trait_caucasus_mountains
 	}
-	s:STATE_ELIZABETPOL = {
+	s:STATE_ELIZAVETPOL = {
 		add_state_trait = state_trait_caucasus_mountains
 	}
+	s:STATE_HUDAVENDIGAR = {
+		add_state_trait = state_trait_north_anatolian_fault
+	}
+	s:STATE_KASTAMONU = {
+		add_state_trait = state_trait_north_anatolian_fault
+	}
+	s:STATE_ERZURUM = {
+		add_state_trait = state_trait_north_anatolian_fault
+	}
 
-	# 89_india_traits.txt
+	# nst_09_india_traits.txt
 	s:STATE_TAJIKISTAN = {
 		add_state_trait = state_trait_pamir_mountains
 	}
@@ -457,6 +520,7 @@ GLOBAL = {
 		add_state_trait = state_trait_pamir_mountains
 	}
 	s:STATE_KABUL = {
+		add_state_trait = state_trait_khyber_pass
 		add_state_trait = state_trait_hindu_kush
 	}
 	s:STATE_CENTRAL_HIGHLANDS = {
@@ -471,8 +535,26 @@ GLOBAL = {
 	s:STATE_KASHMIR = {
 		add_state_trait = state_trait_hindu_kush
 	}
+	s:STATE_QUETTA = {
+		add_state_trait = state_trait_bolan_pass
+	}
+	s:STATE_PASHTUNISTAN = {
+		add_state_trait = state_trait_khyber_pass
+	}
+	s:STATE_KURNOOL = {
+		add_state_trait = state_trait_deccan_plateau
+	}
+	s:STATE_HYDERABAD = {
+		add_state_trait = state_trait_deccan_plateau
+	}
+	s:STATE_MYSORE = {
+		add_state_trait = state_trait_deccan_plateau
+	}
+	s:STATE_RAJPUTANA = {
+		add_state_trait = state_trait_thar_desert
+	}
 
-	# 90_south_east_asia_traits.txt
+	# nst_10_south_east_asia_traits.txt
 	s:STATE_ARAKAN = {
 		add_state_trait = state_trait_arakan
 	}
@@ -511,8 +593,11 @@ GLOBAL = {
 	s:STATE_SHAN_STATES = {
 		add_state_trait = state_trait_salween_river
 	}
+	s:STATE_TONKIN = {
+		add_state_trait = state_trait_red_river_delta
+	}
 
-	# 91_far_east_asia_traits.txt
+	# nst_11_far_east_asia_traits.txt
 	s:STATE_FORMOSA = {
 		add_state_trait = state_trait_central_mountain_range
 	}
@@ -526,6 +611,7 @@ GLOBAL = {
 		add_state_trait = state_trait_japanese_alps
 	}
 	s:STATE_TOKAI = {
+		add_state_trait = state_trait_onamazu
 		add_state_trait = state_trait_japanese_alps
 	}
 	s:STATE_IRKUTSK = {
@@ -548,6 +634,7 @@ GLOBAL = {
 		add_state_trait = state_trait_fushun_coalfield
 	}
 	s:STATE_HENAN = {
+		add_state_trait = state_trait_chinas_sorrow
 		add_state_trait = state_trait_central_plains
 	}
 	s:STATE_SUZHOU = {
@@ -565,8 +652,38 @@ GLOBAL = {
 	s:STATE_YUNNAN = {
 		add_state_trait = state_trait_paktong
 	}
+	s:STATE_KANTO = {
+		add_state_trait = state_trait_onamazu
+	}
+	s:STATE_KANSAI = {
+		add_state_trait = state_trait_onamazu
+	}
+	s:STATE_SHIKOKU = {
+		add_state_trait = state_trait_onamazu
+	}
+	s:STATE_TOHOKU = {
+		add_state_trait = state_trait_onamazu
+	}
+	s:STATE_SHANDONG = {
+		add_state_trait = state_trait_chinas_sorrow
+	}
+	s:STATE_ZHILI = {
+		add_state_trait = state_trait_chinas_sorrow
+	}
+	s:STATE_EASTERN_HUBEI = {
+		add_state_trait = state_trait_yangtze_floodplain
+	}
+	s:STATE_SOUTHERN_ANHUI = {
+		add_state_trait = state_trait_yangtze_floodplain
+	}
+	s:STATE_HUNAN = {
+		add_state_trait = state_trait_yangtze_floodplain
+	}
+	s:STATE_JIANGXI = {
+		add_state_trait = state_trait_yangtze_floodplain
+	}
 
-	# 92_oceania_traits.txt
+	# nst_12_oceania_traits.txt
 	s:STATE_EASTERN_NEW_GUINEA = {
 		add_state_trait = state_trait_new_guinea_highlands
 	}
@@ -576,5 +693,8 @@ GLOBAL = {
 	s:STATE_NEW_SOUTH_WALES = {
 		remove_state_trait = state_trait_natural_harbors
 		add_state_trait = state_trait_sydney_harbour
+	}
+	s:STATE_VICTORIA = {
+		add_state_trait = state_trait_victorian_bush
 	}
 }

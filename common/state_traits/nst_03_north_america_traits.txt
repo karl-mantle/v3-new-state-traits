@@ -47,6 +47,7 @@ state_trait_mississippi_delta = {
 		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		building_cotton_plantation_throughput_add = 0.1
+		state_harvest_condition_flood_impact_mult = 0.25
 	}
 }
 
@@ -171,5 +172,57 @@ state_trait_perique_tobacco = {
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
+	}
+}
+
+state_trait_san_andreas_fault = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		state_harvest_condition_earthquake_impact_mult = 0.25
+	}
+}
+
+state_trait_northwoods = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
+
+	modifier = {
+		building_group_bg_logging_throughput_add = 0.1 # the white pine frontier
+		state_harvest_condition_wildfire_impact_mult = 0.25 # Peshtigo and the Great Michigan Fire (1871), Hinckley (1894)
+	}
+}
+
+state_trait_chaparral = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		state_harvest_condition_wildfire_impact_mult = 0.25
+	}
+}
+# Low-phosphorus surface ore dug by steam shovel and shipped from Duluth, ideal for the Bessemer process
+state_trait_mesabi_range = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+
+	technology_modifier = {
+		technologies = { bessemer_process }
+		modifier = {
+			building_iron_mine_throughput_add = 0.15
+		}
+	}
+}
+
+# Sulphur under quicksand, unreachable until the Frasch process (1894) melted it out through oil-drilling rigs: -20% becomes +20%
+state_trait_gulf_coast_salt_domes = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+
+	modifier = {
+		building_sulfur_mine_throughput_add = -0.2
+	}
+
+	technology_modifier = {
+		technologies = { pumpjacks }
+		modifier = {
+			building_sulfur_mine_throughput_add = 0.4
+		}
 	}
 }

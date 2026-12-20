@@ -128,3 +128,28 @@ state_trait_paktong = {
 		building_copper_mine_throughput_add = 0.2
 	}
 }
+
+state_trait_onamazu = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		state_harvest_condition_earthquake_impact_mult = 0.25
+	}
+}
+
+state_trait_chinas_sorrow = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		state_harvest_condition_flood_impact_mult = 0.25
+	}
+}
+
+state_trait_yangtze_floodplain = {
+	icon = "gfx/interface/icons/state_trait_icons/disaster_zone.dds"
+
+	modifier = {
+		building_rice_farm_throughput_add = 0.15 # "When Huguang ripens, all under heaven is fed"
+		state_harvest_condition_flood_impact_mult = 0.25
+	}
+}

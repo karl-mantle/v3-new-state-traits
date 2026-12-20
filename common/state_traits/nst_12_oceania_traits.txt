@@ -24,3 +24,11 @@ state_trait_sydney_harbour = {
 		state_market_access_price_impact = 0.05
 	}
 }
+state_trait_victorian_bush = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
+
+	modifier = {
+		building_group_bg_logging_throughput_add = 0.1 # mountain ash timber
+		state_harvest_condition_wildfire_impact_mult = 0.25 # Black Thursday (1851), Red Tuesday (1898)
+	}
+}

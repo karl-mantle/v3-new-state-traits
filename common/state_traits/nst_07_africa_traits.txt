@@ -134,3 +134,24 @@ state_trait_serengeti = {
 		building_group_bg_plantations_throughput_add = -0.1
 	}
 }
+state_trait_great_karoo = {
+	icon = "gfx/interface/icons/state_trait_icons/dry_climate.dds"
+
+	modifier = {
+		building_group_bg_ranching_throughput_add = 0.15 # Merino wool and ostrich feathers
+		building_group_bg_agriculture_throughput_add = -0.1
+		state_harvest_condition_drought_impact_mult = 0.25
+	}
+}
+
+# Low-grade reef gold, made workable by the cyanide process (1887) and deep-level shafts
+state_trait_witwatersrand = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			building_gold_mine_throughput_add = 0.2
+		}
+	}
+}

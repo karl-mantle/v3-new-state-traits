@@ -13,3 +13,19 @@
 		}
 	}
 }
+# Phosphoric ore, worthless for steel until the Thomas-Gilchrist process (1878).
+# The Luleå and Narvik ore railways followed and Kiruna became Europe's largest iron mine: -10% becomes +20%
+state_trait_kiruna = {
+	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+
+	modifier = {
+		building_iron_mine_throughput_add = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { open_hearth_process }
+		modifier = {
+			building_iron_mine_throughput_add = 0.3
+		}
+	}
+}
