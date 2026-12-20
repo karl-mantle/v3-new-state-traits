@@ -136,7 +136,7 @@ state_trait_the_great_basin_desert = {
 }
 
 state_trait_bone_valley = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_sulfur.dds"
 	modifier = {
 		building_sulfur_mine_throughput_add = 0.1
 	}
@@ -186,7 +186,7 @@ state_trait_rocky_mountains = {
 }
 
 state_trait_appalachian_coal = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
 	}
@@ -352,7 +352,7 @@ state_trait_hudson_bay = {
 }
 
 state_trait_copper_country = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.2
@@ -360,7 +360,7 @@ state_trait_copper_country = {
 }
 
 state_trait_american_copper_belt = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.1
@@ -522,7 +522,7 @@ state_trait_san_juan_basin = {
 }
 
 state_trait_lead_belt = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_lead.dds"
 	
 	modifier = {
 		building_lead_mine_throughput_add = 0.15
@@ -530,7 +530,7 @@ state_trait_lead_belt = {
 }
 
 state_trait_burley_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -538,7 +538,7 @@ state_trait_burley_tobacco = {
 }
 
 state_trait_perique_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -571,7 +571,7 @@ state_trait_chaparral = {
 }
 # Low-phosphorus surface ore dug by steam shovel and shipped from Duluth, ideal for the Bessemer process
 state_trait_mesabi_range = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	technology_modifier = {
 		technologies = { bessemer_process }
@@ -583,7 +583,7 @@ state_trait_mesabi_range = {
 
 # Sulphur under quicksand, unreachable until the Frasch process (1894) melted it out through oil-drilling rigs: -20% becomes +20%
 state_trait_gulf_coast_salt_domes = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_sulfur.dds"
 
 	modifier = {
 		building_sulfur_mine_throughput_add = -0.2

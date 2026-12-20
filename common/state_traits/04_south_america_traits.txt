@@ -1,5 +1,5 @@
 ﻿state_trait_serra_dos_carajas = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -33,7 +33,7 @@ state_trait_la_costa = {
 }
 
 state_trait_el_mutun = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -200,7 +200,7 @@ state_trait_canales_patagonicos = { # araucania
 }
 
 state_trait_reconcavo = {
-	icon = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -217,7 +217,7 @@ state_trait_sertao = {
 }
 
 state_trait_mata_atlantica = {
-	icon = "gfx/interface/icons/state_trait_icons/tropical_climate.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_sugar.dds"
 
 	modifier = {
 		building_sugar_plantation_throughput_add = 0.15
@@ -235,7 +235,7 @@ state_trait_gran_chaco = {
 }
 
 state_trait_terra_roxa = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coffee.dds"
 
 	modifier = {
 		building_coffee_plantation_throughput_add = 0.1
@@ -243,7 +243,7 @@ state_trait_terra_roxa = {
 }
 
 state_trait_domeyko_fault = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.1
@@ -293,7 +293,7 @@ state_trait_guanabara_bay = {
 }
 
 state_trait_iron_quadrangle = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 	
 	modifier = {
 		building_iron_mine_throughput_add = 0.15
@@ -301,7 +301,7 @@ state_trait_iron_quadrangle = {
 }
 
 state_trait_demerara_sugar = {
-	icon = "gfx/interface/icons/state_trait_icons/tropical_climate.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_sugar.dds"
 	
 	modifier = {
 		building_sugar_plantation_throughput_add = 0.15

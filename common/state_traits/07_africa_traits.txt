@@ -1,5 +1,5 @@
 ﻿state_trait_waterberg_coalfield = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -81,7 +81,7 @@ state_trait_mitidja_plain = {
 }
 
 state_trait_mokta_el_hadid = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -141,7 +141,7 @@ state_trait_white_nile = {
 }
 
 state_trait_khouribga_basin = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_sulfur.dds"
 
 	modifier = {
 		building_sulfur_mine_throughput_add = 0.1
@@ -149,7 +149,7 @@ state_trait_khouribga_basin = {
 }
 
 state_trait_african_copper_belt = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.2
@@ -277,7 +277,7 @@ state_trait_walvis_bay = {
 }
 
 state_trait_rooibos_tea = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
 	
 	modifier = {
 		building_tea_plantation_throughput_add = 0.2

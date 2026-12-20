@@ -16,7 +16,7 @@ state_trait_bergslagen = {
 }
 
 state_trait_malmberget = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -87,7 +87,7 @@ state_trait_christianiafjorden = {
 }
 
 state_trait_kongsberg_silver_mine = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -114,7 +114,7 @@ state_trait_scandes = {
 # Phosphoric ore, worthless for steel until the Thomas-Gilchrist process (1878).
 # The Luleå and Narvik ore railways followed and Kiruna became Europe's largest iron mine: -10% becomes +20%
 state_trait_kiruna = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = -0.1

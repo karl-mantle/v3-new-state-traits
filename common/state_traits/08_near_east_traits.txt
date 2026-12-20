@@ -134,7 +134,7 @@ state_trait_tihamah = {
 }
 
 state_trait_kuznetsk_basin = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
 	}
@@ -167,7 +167,7 @@ state_trait_anatolian_plateau = {
 }
 
 state_trait_pontus = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
 
 	modifier = {
 		building_group_bg_agriculture_throughput_add = 0.1
@@ -177,7 +177,7 @@ state_trait_pontus = {
 }
 
 state_trait_zonguldak_basin = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -199,7 +199,7 @@ state_trait_bosporus = {
 
 # added by v3-new-state-traits
 state_trait_mocha = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coffee.dds"
 	
 	modifier = {
 		building_coffee_plantation_throughput_add = 0.2
@@ -272,7 +272,7 @@ state_trait_ishim_river = {
 }
 
 state_trait_alborz_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.15
@@ -280,7 +280,7 @@ state_trait_alborz_coalfield = {
 }
 
 state_trait_latakia_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15
@@ -288,7 +288,7 @@ state_trait_latakia_tobacco = {
 }
 
 state_trait_oriental_tobacco = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tobacco.dds"
 	
 	modifier = {
 		building_tobacco_plantation_throughput_add = 0.15

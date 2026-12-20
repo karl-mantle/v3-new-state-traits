@@ -102,7 +102,7 @@ state_trait_eastern_steppe = {
 }
 
 state_trait_kaiping_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -123,7 +123,7 @@ state_trait_edo_bay = {
 }
 
 state_trait_chikuho_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -131,7 +131,7 @@ state_trait_chikuho_coalfield = {
 }
 
 state_trait_ishikari_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -169,7 +169,7 @@ state_trait_kanto_plain = {
 }
 
 state_trait_naha_cane_fields = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_sugar.dds"
 
 	modifier = {
 		building_sugar_plantation_throughput_add = 0.1
@@ -380,7 +380,7 @@ state_trait_yangtze_delta = {
 }
 
 state_trait_fushun_coalfield = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -388,7 +388,7 @@ state_trait_fushun_coalfield = {
 }
 
 state_trait_shanxi_coalfields = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -396,7 +396,7 @@ state_trait_shanxi_coalfields = {
 }
 
 state_trait_paktong = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_copper.dds"
 
 	modifier = {
 		building_copper_mine_throughput_add = 0.2

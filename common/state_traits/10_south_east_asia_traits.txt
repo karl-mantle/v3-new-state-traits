@@ -119,7 +119,7 @@ state_trait_borneo_rainforest = {
 }
 
 state_trait_quang_yen_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1

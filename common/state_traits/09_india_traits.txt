@@ -83,7 +83,7 @@ state_trait_galle_harbor = {
 }
 
 state_trait_raniganj_coalfield = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.15
@@ -91,7 +91,7 @@ state_trait_raniganj_coalfield = {
 }
 
 state_trait_himalayan_foothills = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
 
 	modifier = {
 		building_tea_plantation_throughput_add = 0.25
@@ -99,7 +99,7 @@ state_trait_himalayan_foothills = {
 }
 
 state_trait_jharia_dhanbad_coalfield  = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -107,7 +107,7 @@ state_trait_jharia_dhanbad_coalfield  = {
 }
 
 state_trait_western_ghats  = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coffee.dds"
 
 	modifier = {
 		building_coffee_plantation_throughput_add = 0.1
@@ -164,7 +164,7 @@ state_trait_hindu_kush = {
 }
 
 state_trait_darjeeling_tea = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
 	
 	modifier = {
 		building_tea_plantation_throughput_add = 0.2
@@ -172,7 +172,7 @@ state_trait_darjeeling_tea = {
 }
 
 state_trait_ceylon_tea = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_tea.dds"
 	
 	modifier = {
 		building_tea_plantation_throughput_add = 0.2

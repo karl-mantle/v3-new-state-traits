@@ -67,7 +67,7 @@ state_trait_antarctic_whaling = {
 }
 
 state_trait_terra_rossa = {
-	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_wine.dds"
 
 	modifier = {
 		building_vineyard_throughput_add = 0.10

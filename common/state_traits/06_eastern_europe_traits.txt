@@ -24,7 +24,7 @@ state_trait_russian_forest = {
 }
 
 state_trait_ural_iron = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 
 	modifier = {
 		building_iron_mine_throughput_add = 0.2
@@ -302,7 +302,7 @@ state_trait_neman_river = {
 }
 
 state_trait_donets_coalfield = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -310,7 +310,7 @@ state_trait_donets_coalfield = {
 }
 
 state_trait_most_basin = {
-	icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	icon = "gfx/interface/icons/state_trait_icons/resources_coal.dds"
 	
 	modifier = {
 		building_coal_mine_throughput_add = 0.1
@@ -326,7 +326,7 @@ state_trait_joachimsthal = {
 }
 
 state_trait_kryvbas = {
-    icon = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+    icon = "gfx/interface/icons/state_trait_icons/resources_iron.dds"
 	
 	modifier = {
 		building_iron_mine_throughput_add = 0.1
